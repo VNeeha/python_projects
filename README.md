@@ -11,7 +11,7 @@ python_projects/
 │
 ├── environment.yml        # Conda environment specification
 ├── env/                   # Local Conda/virtual environment (optional)
-├── finance_tracker/       # Example project folder
+├── finance_tracker_CLI/       # Example project folder
 │   ├── main.py
 │   └── README.md
 │
@@ -51,7 +51,7 @@ conda activate python_projects_env
 
 ### 4. Run any project
 ```bash
-cd finance_tracker
+cd finance_tracker_CLI
 python main.py
 ```
 
