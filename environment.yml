@@ -1,0 +1,10 @@
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - matplotlib
+  - requests
+  - rich
+  - typer
+  - black
+  - flake8
